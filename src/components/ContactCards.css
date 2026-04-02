@@ -1,0 +1,112 @@
+.contact-cards-section {
+  padding: 10px 10%;
+  text-align: center;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+}
+
+.contact-cards-section h3 {
+  font-size: 0.85rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #6366f1;
+  margin-bottom: 10px;
+}
+
+.contact-cards-section h2 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 70px;
+}
+
+/* WRAPPER */
+.contact-cards {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  perspective: 1200px;
+}
+
+/* CARD */
+.contact-card {
+  width: 280px;
+  padding: 40px 30px;
+  border-radius: 26px;
+  text-decoration: none;
+  background: #ffffff;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.12);
+  transition: transform 0.6s ease, box-shadow 0.6s ease;
+  transform-style: preserve-3d;
+  color: inherit;
+}
+
+.contact-card:hover {
+  transform: translateY(-15px) rotateX(8deg);
+  box-shadow: 0 50px 120px rgba(0, 0, 0, 0.25);
+}
+
+/* ICON */
+.contact-card .icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.2rem;
+  color: #fff;
+  transform: translateZ(40px);
+  animation: floatIcon 4s ease-in-out infinite;
+}
+
+/* CARD COLORS */
+.contact-card.whatsapp .icon {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.contact-card.email .icon {
+  background: linear-gradient(135deg, #6366f1, #4f46e5);
+}
+
+.contact-card.call .icon {
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+}
+
+/* TEXT */
+.contact-card h4 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #0f172a;
+  transform: translateZ(20px);
+}
+
+.contact-card p {
+  font-size: 0.95rem;
+  color: #475569;
+  transform: translateZ(15px);
+}
+
+/* ICON FLOAT */
+@keyframes floatIcon {
+  0%, 100% {
+    transform: translateZ(40px) translateY(0);
+  }
+  50% {
+    transform: translateZ(40px) translateY(-10px);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .contact-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-card {
+    width: 100%;
+    max-width: 320px;
+  }
+}

@@ -1,0 +1,108 @@
+.journey-section {
+  padding: 120px 10%;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  text-align: center;
+}
+
+.journey-section h3 {
+  font-size: 0.85rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #6366f1;
+  margin-bottom: 10px;
+}
+
+.journey-section h2 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 70px;
+}
+
+/* CARDS WRAPPER */
+.journey-cards {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  perspective: 1200px;
+}
+
+/* SINGLE CARD */
+.journey-card {
+  background: linear-gradient(145deg, #ffffff, #f1f5f9);
+  padding: 45px 35px;
+  width: 320px;
+  border-radius: 26px;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.12);
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+}
+
+.journey-card:hover {
+  transform: rotateY(12deg) rotateX(6deg) translateY(-12px);
+  box-shadow: 0 50px 120px rgba(99, 102, 241, 0.35);
+}
+
+/* ICON */
+.journey-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6366f1, #ec4899);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+  color: #fff;
+  transform: translateZ(40px);
+  animation: floatIcon 4s ease-in-out infinite;
+  box-shadow: 0 20px 40px rgba(99, 102, 241, 0.45);
+}
+
+.journey-card:nth-child(2) .journey-icon {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+.journey-card:nth-child(3) .journey-icon {
+  background: linear-gradient(135deg, #f59e0b, #ef4444);
+}
+
+/* TEXT */
+.journey-card h4 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 12px;
+  transform: translateZ(25px);
+}
+
+.journey-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #475569;
+  transform: translateZ(18px);
+}
+
+/* ICON FLOAT */
+@keyframes floatIcon {
+  0%, 100% {
+    transform: translateZ(40px) translateY(0);
+  }
+  50% {
+    transform: translateZ(40px) translateY(-10px);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .journey-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .journey-card {
+    width: 100%;
+    max-width: 360px;
+  }
+}

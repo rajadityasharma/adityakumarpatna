@@ -1,0 +1,120 @@
+.contact-section {
+  padding: 70px 15px;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  display: flex;
+  justify-content: center;
+}
+
+/* Wrapper */
+.contact-wrapper {
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+  justify-items: center;
+  /* background-color: #0f172a; */
+}
+
+/* Heading */
+.contact-wrapper h2 {
+  font-size: 40px;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.contact-subtitle {
+  color: #64748b;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+/* Card */
+.contact-card {
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Name + Email Row */
+.input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+/* Input Group */
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #f1f5f9;
+  padding: 12px 14px;
+  border-radius: 10px;
+}
+
+.input-group svg {
+  color: #6366f1;
+  margin-right: 10px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 14px;
+}
+
+/* Message Box */
+textarea {
+  border: none;
+  outline: none;
+  background: #f1f5f9;
+  padding: 14px;
+  border-radius: 10px;
+  resize: none;
+  font-size: 14px;
+}
+
+/* Button */
+.send-btn {
+  background: linear-gradient(135deg, #6366f1, #8b86ec);
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.send-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(79,70,229,0.3);
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+/* Mobile Responsive */
+@media (max-width:768px) {
+
+  .contact-wrapper {
+    max-width: 95%;
+  }
+
+  .contact-card {
+    padding: 28px;
+  }
+
+  .input-row {
+    grid-template-columns: 1fr;
+  }
+
+}
